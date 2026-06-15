@@ -1,0 +1,13 @@
+Model,Audio File,Processing Time (sec)
+tiny,clear_audio.mp4,1.26
+tiny,noisy_audio.mp4,0.8
+tiny,accent_audio.mp4,0.72
+tiny,long_audio.mp4,5.29
+base,clear_audio.mp4,1.54
+base,noisy_audio.mp4,2.15
+base,accent_audio.mp4,1.41
+base,long_audio.mp4,5.5
+small,clear_audio.mp4,4.83
+small,noisy_audio.mp4,4.13
+small,accent_audio.mp4,4.02
+small,long_audio.mp4,16.86
